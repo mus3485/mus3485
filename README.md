@@ -1,19 +1,19 @@
 # Hi, I'm M. Mustafa Raza 👋
 
 ### 🎓 BSc Computer Science Student @ GISMA University, Berlin
-I am a motivated tech student with 1.75 years left in my studies, focused on mastering JavaScript, Next.js, and DevOps.
+I am a motivated tech student, focused on mastering JavaScript, Next.js, and DevOps.
 
 ---
 
 ### 🚀 About Me
-- 📍 **Location:** Berlin, Germany[cite: 1]
-- 🗣️ **Languages:** German (B1) | English (Fluent) | Urdu (Native)[cite: 1]
+- 📍 **Location:** Berlin, Germany
+- 🗣️ **Languages:** German (B1) | English (Fluent) | Urdu (Native)
 - 🎯 **Goal:** Transitioning from "Basics" to Professional Full-Stack/DevOps Engineering.
 - ⚡ **Fun Fact:** I believe in the "30 minutes a day" consistency rule.
 
 ### 🛠️ Technical Skills
-- **Languages:** Python, C, C++, JavaScript (Learning)[cite: 1]
-- **Databases:** MySQL & MariaDB (Relational Design)[cite: 1]
+- **Languages:** Python, C, C++, JavaScript (Learning)
+- **Databases:** MySQL & MariaDB (Relational Design)
 - **Web:** HTML5, CSS3, Responsive Design
 - **DevOps Path:** Exploring Docker & Linux basics
 
